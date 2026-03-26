@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Appointment Scheduling System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="bg-orb bg-orb-a"></div>
+    <div class="bg-orb bg-orb-b"></div>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">Appointment Scheduler</h1>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#appointments" class="nav-link">Appointments</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="hero-kicker">Patient-First Digital Care</p>
+                <h2>Smarter Appointment Booking For Every Visit</h2>
+                <p class="hero-subtitle">Plan consultations in seconds, reduce waiting time, and receive AI-assisted slot recommendations tailored to urgency.</p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary" onclick="navigateToAppointments()">Book Appointment</button>
+                    <a href="#contact" class="btn btn-ghost">Contact Center</a>
+                </div>
+                <div class="hero-metrics">
+                    <div class="metric-card">
+                        <strong>24/7</strong>
+                        <span>Online Booking</span>
+                    </div>
+                    <div class="metric-card">
+                        <strong>AI</strong>
+                        <span>Smart Slot Suggestion</span>
+                    </div>
+                    <div class="metric-card">
+                        <strong>5</strong>
+                        <span>Clinical Departments</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+                <div class="pulse-ring"></div>
+                <div class="pulse-ring ring-2"></div>
+                <div class="pulse-core">Care+</div>
+            </div>
+        </section>
+
+        <section id="appointments" class="appointments-section">
+            <div class="section-container">
+                <div class="form-container">
+                    <h2>Book an Appointment</h2>
+                    <p class="section-intro">Enter patient details and let our assistant help pick the best available slot.</p>
+                    <form id="appointmentForm" class="appointment-form">
+                        <div class="form-group">
+                            <label for="patientName">Patient Name:</label>
+                            <input type="text" id="patientName" name="patientName" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number:</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="appointmentDate">Appointment Date:</label>
+                            <input type="date" id="appointmentDate" name="appointmentDate" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="appointmentTime">Appointment Time:</label>
+                            <input type="time" id="appointmentTime" name="appointmentTime" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="department">Department:</label>
+                            <select id="department" name="department" required>
+                                <option value="">Select Department</option>
+                                <option value="General">General Checkup</option>
+                                <option value="Cardiology">Cardiology</option>
+                                <option value="Dentistry">Dentistry</option>
+                                <option value="Orthopedics">Orthopedics</option>
+                                <option value="Ophthalmology">Ophthalmology</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group form-group-full">
+                            <label for="notes">Additional Notes:</label>
+                            <textarea id="notes" name="notes" rows="4"></textarea>
+                        </div>
+
+                        <div class="ai-panel">
+                            <h3>AI Scheduling Assistant</h3>
+                            <p>Get a smart recommendation based on department, date, and symptoms/notes.</p>
+                            <button type="button" class="btn btn-secondary" id="aiSuggestBtn">Get AI Recommendation</button>
+                            <div id="aiSuggestion" class="ai-suggestion hidden"></div>
+                        </div>
+
+                        <button type="submit" class="btn btn-success">Schedule Appointment</button>
+                    </form>
+                </div>
+
+                <div class="appointments-list">
+                    <h2 class="heading-appo">Your Appointments</h2>
+                    <p class="section-intro">Track all scheduled visits and manage changes quickly.</p>
+                    <div id="appointmentsList" class="list-container">
+                        <p class="empty-message">No appointments scheduled yet</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2>Contact Us</h2>
+            <div class="contact-info">
+                <p><strong>Phone:</strong> 8858834693</p>
+                <p><strong>Email:</strong> riteshprasad230@gmail.com</p>
+                <p><strong>Address:</strong> 123 Medical Center, Healthcare City, HC 12345</p>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2024 Patient Appointment Scheduling System. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

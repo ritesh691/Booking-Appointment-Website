@@ -1,0 +1,26 @@
+{
+  "name": "patient-appointment-backend",
+  "version": "1.0.0",
+  "description": "Patient Appointment Scheduling System Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "appointment",
+    "scheduling",
+    "patient",
+    "healthcare"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.20"
+  }
+}
